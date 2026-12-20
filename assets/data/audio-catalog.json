@@ -1,0 +1,56 @@
+{
+  "version": "1.0.0",
+  "source": {
+    "name": "EveryAyah",
+    "url": "https://everyayah.com/",
+    "license": "روابط صوتية خارجية من المصدر؛ راجع شروط المصدر قبل إعادة التوزيع",
+    "notes": "الروابط مجزأة آية بآية، ويُبنى اسم الملف من رقم السورة والآية بثلاث خانات."
+  },
+  "reciters": [
+    {
+      "id": "alafasy-128",
+      "nameAr": "مشاري راشد العفاسي",
+      "nameEn": "Mishary Rashid Alafasy",
+      "folder": "Alafasy_128kbps",
+      "bitrate": "128 kbps",
+      "riwayah": "حفص عن عاصم",
+      "active": true
+    },
+    {
+      "id": "husary-128",
+      "nameAr": "محمود خليل الحصري",
+      "nameEn": "Mahmoud Khalil Al-Husary",
+      "folder": "Husary_128kbps",
+      "bitrate": "128 kbps",
+      "riwayah": "حفص عن عاصم",
+      "active": true
+    },
+    {
+      "id": "sudais-128",
+      "nameAr": "عبد الرحمن السديس",
+      "nameEn": "Abdur-Rahman As-Sudais",
+      "folder": "Abdurrahmaan_As-Sudais_128kbps",
+      "bitrate": "128 kbps",
+      "riwayah": "حفص عن عاصم",
+      "active": true
+    },
+    {
+      "id": "maher-128",
+      "nameAr": "ماهر المعيقلي",
+      "nameEn": "Maher Al-Muaiqly",
+      "folder": "MaherAlMuaiqly128kbps",
+      "bitrate": "128 kbps",
+      "riwayah": "حفص عن عاصم",
+      "active": true
+    },
+    {
+      "id": "shuraym-128",
+      "nameAr": "سعود الشريم",
+      "nameEn": "Saood Ash-Shuraym",
+      "folder": "Saood_ash-Shuraym_128kbps",
+      "bitrate": "128 kbps",
+      "riwayah": "حفص عن عاصم",
+      "active": true
+    }
+  ]
+}

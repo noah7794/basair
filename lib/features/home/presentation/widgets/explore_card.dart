@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../domain/models/explore_item.dart';
+import '../../../quran/presentation/pages/quran_page.dart';
 
 /// بطاقة استكشاف تفاعلية تعرض أقسام بصائر الأربعة.
 ///
@@ -118,7 +119,18 @@ class _ExploreCardState extends State<ExploreCard> {
             itemBuilder: (BuildContext context, int index) {
               return _ExploreBanner(
                 item: _items[index],
-                onExplore: _showNextCard,
+                onExplore: () {
+                  if (index == 0) {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const QuranPage(),
+                      ),
+                    );
+                  } else {
+                    _showNextCard();
+                  }
+                },
                 primaryColor: _primaryColor,
                 goldColor: _goldColor,
                 currentIndex: _currentIndex,

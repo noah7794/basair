@@ -1,16 +1,37 @@
-# basair
+# بصائر
 
-A new Flutter project.
+تطبيق معرفي إسلامي باللغة العربية وواجهة RTL مبني باستخدام Flutter.
 
-## Getting Started
+## قسم القرآن الكريم
 
-This project is a starting point for a Flutter application.
+يتضمن الإصدار الحالي قارئ قرآن أصليًا داخل تطبيق Flutter، ويشمل:
 
-A few resources to get you started if this is your first Flutter project:
+- بيانات حفص عن عاصم محليًا: ١١٤ سورة، ٦٢٣٦ آية، مع الصفحة والجزء.
+- فهرس السور مع بيان المكي والمدني وعدد الآيات.
+- قراءة السورة وتكبير وتصغير النص.
+- البحث النصي داخل القرآن والانتقال من النتيجة إلى موضع الآية.
+- التفسير الميسر مرتبط بكل آية من مصدر QuranEnc.com.
+- حفظ الآيات وآخر موضع قراءة محليًا باستخدام SharedPreferences.
+- التلاوة آية بآية عبر روابط EveryAyah مع اختيار القارئ.
+- دعم RTL وربط قسم القرآن ببطاقات الصفحة الرئيسية.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## التشغيل
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
+
+للتشغيل على الويب:
+
+```bash
+flutter run -d chrome
+```
+
+## مصادر البيانات
+
+- نص القرآن: [quran-ws/quran-text](https://github.com/quran-ws/quran-text)، إصدار مثبت، رواية حفص عن عاصم.
+- التفسير الميسر: [QuranEnc.com](https://quranenc.com/)، محفوظ محليًا كما ورد من المصدر.
+- التلاوة: [EveryAyah](https://everyayah.com/)، روابط خارجية آية بآية دون نسخ ملفات الصوت داخل المستودع.
+
+البيانات الدينية المعروضة في التطبيق ليست مولدة بواسطة نموذج لغوي.

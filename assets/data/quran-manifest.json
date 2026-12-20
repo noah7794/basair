@@ -1,0 +1,22 @@
+{
+  "manifestVersion": "1.0.0",
+  "dataset": "basair-quran-hafs",
+  "source": "Quran.ws / quran-ws/quran-text",
+  "sourceUrl": "https://github.com/quran-ws/quran-text",
+  "sourceCommit": "46462ffa26fc5e8eac4c821546d516eb4cc19fff",
+  "riwayah": "hafs",
+  "riwayahAr": "حفص عن عاصم",
+  "edition": "مصحف المدينة — KFGQPC",
+  "sha256": "3100e9079b709144402a224f86831a704cf7e2a7a325898befca1afae7942f82",
+  "counts": {
+    "surahs": 114,
+    "ayahs": 6236,
+    "pages": 604,
+    "juz": 30
+  },
+  "verification": {
+    "method": "sha256-file-and-structural-checks",
+    "tool": "scripts/verify_quran_data.py",
+    "note": "تثبت البصمة التطابق مع ملف الإصدار المحفوظ، ولا تستبدل مراجعة المصدر المتخصص."
+  }
+}

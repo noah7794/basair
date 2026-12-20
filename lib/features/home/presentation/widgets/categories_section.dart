@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'category_card.dart';
 import '../../../scholars/presentation/pages/scholars_page.dart';
+import '../../../quran/presentation/pages/quran_page.dart';
 
 /// قسم استكشف المعرفة في الصفحة الرئيسية.
 ///
@@ -202,6 +203,16 @@ class CategoriesSection extends StatelessWidget {
 
                 // التعامل مع الضغط على القسم.
                 onTap: () {
+                  if (category.title == 'القرآن') {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => const QuranPage(),
+                      ),
+                    );
+                    return;
+                  }
+
                   // إذا ضغط المستخدم على قسم العلماء.
                   if (category.title == 'العلماء') {
                     Navigator.push(
